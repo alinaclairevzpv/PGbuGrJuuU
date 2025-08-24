@@ -1,0 +1,32 @@
+import random
+
+# Generate a random list of 10 numbers between 1 and 100
+random_list = [random.randint(1, 100) for i in range(10)]
+
+# Shuffle the list
+random.shuffle(random_list)
+
+# Print the shuffled list
+print(random_list)
+
+# Calculate the sum of the list
+total = sum(random_list)
+print("Total:", total)
+
+# Sort the list in ascending order
+random_list.sort()
+print("Sorted list:", random_list)
+
+# Generate a random number between 1 and 10
+random_number = random.randint(1, 10)
+print("Random number:", random_number)
+
+# Check if the random number is in the list
+if random_number in random_list:
+    print("Random number is in the list")
+else:
+    print("Random number is not in the list")
+
+# Calculate the average of the list
+average = total / len(random_list)
+print("Average:", average)
